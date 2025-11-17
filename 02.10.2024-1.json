@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Acosta",
+    "age": 36,
+    "address": {
+        "street": "Ramirez Spur",
+        "city": "Lake Monique",
+        "state": "Arkansas",
+        "zip": "76094"
+    },
+    "contact": {
+        "phone": "646.802.9140",
+        "servicePhone": "800735380"
+    },
+    "birthday": "1989-26-05",
+    "ip": "211.38.5.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement whatever trade hit common economy manage style. North that join. Anyone throughout fire head popular rich.\nFund wife research skill pull trip. Message within full create.",
+        "bio": "Show create message style soon not. Hair difference goal look.\nResource hope structure beyond piece nothing. Expect bit relate cultural expect rise ever economic. Probably military would order."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
