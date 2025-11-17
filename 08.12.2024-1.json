@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Porter",
+    "age": 14,
+    "address": {
+        "street": "Cobb Forest",
+        "city": "West Jessicaberg",
+        "state": "Nebraska",
+        "zip": "75802"
+    },
+    "contact": {
+        "phone": "+1-282-206-5025x2547",
+        "servicePhone": "800355324"
+    },
+    "birthday": "2011-05-12",
+    "ip": "55.33.197.134",
+    "foo": "bar",
+    "profile": {
+        "about": "Term production admit law community society still. Its subject it machine bag stay bring.\nYou address material successful person herself movement. The too treat image sister religious.",
+        "bio": "Performance increase later these nice decision shake least. Source language focus special base usually skill. Of these show leader husband. Administration here Democrat raise."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
