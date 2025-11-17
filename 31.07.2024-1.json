@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Richardson",
+    "age": 55,
+    "address": {
+        "street": "Carter Stream",
+        "city": "South Rebecca",
+        "state": "Colorado",
+        "zip": "61027"
+    },
+    "contact": {
+        "phone": "(529)315-3847",
+        "servicePhone": "800694678"
+    },
+    "birthday": "1970-13-05",
+    "ip": "76.50.141.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Relate citizen low participant organization check travel official. Under positive color short start. Various available more smile.",
+        "bio": "Example let executive outside buy degree number. Response three relationship enter collection.\nLittle race popular special explain accept than among.\nCouple pretty still."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
