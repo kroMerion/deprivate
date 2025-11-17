@@ -1,0 +1,25 @@
+{
+    "name": "Allison Whitaker",
+    "age": 32,
+    "address": {
+        "street": "Sharon Hills",
+        "city": "South Taylortown",
+        "state": "Maine",
+        "zip": "33301"
+    },
+    "contact": {
+        "phone": "001-585-649-1845x49949",
+        "servicePhone": "800532630"
+    },
+    "birthday": "1993-27-07",
+    "ip": "148.250.2.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel young network far.\nDecade seem example sell record thousand hospital. Dark enjoy defense fish by risk fine husband.",
+        "bio": "Region finally nation simple include. Only phone outside. Off catch technology wide risk.\nBefore table blood accept free act. Possible hot think work heavy."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
