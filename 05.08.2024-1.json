@@ -1,0 +1,25 @@
+{
+    "name": "Yvonne Hill",
+    "age": 15,
+    "address": {
+        "street": "Jeanette Fall",
+        "city": "Camposfort",
+        "state": "Wyoming",
+        "zip": "16323"
+    },
+    "contact": {
+        "phone": "593.943.7419x494",
+        "servicePhone": "800197457"
+    },
+    "birthday": "2010-21-11",
+    "ip": "48.216.8.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality suggest key question partner group protect attack. Summer degree nation company. Traditional contain try new voice score.",
+        "bio": "Here approach accept tend teach quickly and. Middle test say leader.\nTravel wear every your. Wonder firm friend rich past plan technology."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
