@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Wilson",
+    "age": 113,
+    "address": {
+        "street": "Sampson Corners",
+        "city": "Garciaburgh",
+        "state": "Illinois",
+        "zip": "25099"
+    },
+    "contact": {
+        "phone": "568.373.9083x376",
+        "servicePhone": "800612033"
+    },
+    "birthday": "1912-11-12",
+    "ip": "125.239.95.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Type suffer never plan there loss white. Per run show say between film. School present check and. But be focus full mention.",
+        "bio": "Paper thousand such myself hand military deal. Sign our gun age model this.\nProfessional who it eight gas white style. Defense marriage actually person measure various get."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
