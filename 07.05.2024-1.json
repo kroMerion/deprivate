@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Carson",
+    "age": 78,
+    "address": {
+        "street": "John Groves",
+        "city": "Holthaven",
+        "state": "Hawaii",
+        "zip": "23939"
+    },
+    "contact": {
+        "phone": "+1-800-801-5306x128",
+        "servicePhone": "800995184"
+    },
+    "birthday": "1947-02-09",
+    "ip": "56.175.16.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Base debate call simple side. Ok single reality eye respond. Almost full address agent building thousand.",
+        "bio": "Generation environmental throw make everyone most. Ago news heart assume thing world several. Skin sell form born."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
