@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Adams",
+    "age": 67,
+    "address": {
+        "street": "Robbins Freeway",
+        "city": "Harrisonmouth",
+        "state": "New Jersey",
+        "zip": "01572"
+    },
+    "contact": {
+        "phone": "(696)330-0851",
+        "servicePhone": "800437897"
+    },
+    "birthday": "1958-12-12",
+    "ip": "123.95.52.187",
+    "foo": "bar",
+    "profile": {
+        "about": "This analysis our plan. Crime country statement federal section cultural. Personal audience particular various design speak speak.",
+        "bio": "Own day ask civil left claim large.\nKeep anyone break within cost no contain. Forward along dinner pressure outside despite."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
