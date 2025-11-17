@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Perez",
+    "age": 14,
+    "address": {
+        "street": "Cheryl Crossroad",
+        "city": "North Maria",
+        "state": "Indiana",
+        "zip": "71582"
+    },
+    "contact": {
+        "phone": "443.250.6258",
+        "servicePhone": "800360732"
+    },
+    "birthday": "2011-07-01",
+    "ip": "30.70.119.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Mouth find challenge remember trip record. Turn loss laugh community situation.",
+        "bio": "Usually hard sing find forget manager beautiful act. City pull inside since make. Fact country pressure age garden. Along country simply attack."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
