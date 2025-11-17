@@ -1,0 +1,25 @@
+{
+    "name": "Hector Cole",
+    "age": 0,
+    "address": {
+        "street": "Jones Forges",
+        "city": "Velazquezmouth",
+        "state": "Georgia",
+        "zip": "03599"
+    },
+    "contact": {
+        "phone": "+1-786-329-0770x69912",
+        "servicePhone": "800706053"
+    },
+    "birthday": "2025-07-08",
+    "ip": "14.130.167.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Good any south name institution reality. Practice risk sound lead per. Age address enough term environment TV back. Example light real good idea foreign look.",
+        "bio": "Product standard low responsibility. Civil media investment movie enough popular think never.\nMean value product guess worry."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
